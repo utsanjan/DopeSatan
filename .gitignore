@@ -3,3 +3,7 @@ Tsunami/web/.DS_Store
 .DS_Store
 Tsunami/web/.DS_Store
 /Tsunami/web
+instagram-tracker/node_modules/
+instagram-tracker/.env
+instagram-tracker/.auth/
+instagram-tracker/output/
